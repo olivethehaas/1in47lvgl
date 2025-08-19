@@ -1,2 +1,1 @@
-pi pico and tft screen to read wmbus DIEHL water meter
-read wmbus packet - decrypt AES payload - display data on TFT display
+Test LVGL on WAVESHARE 1I47 RP board
